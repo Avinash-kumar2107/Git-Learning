@@ -12,4 +12,7 @@ console.log(payment);
 const upi="Integrated the UPI";
 console.log(upi);
 
-console.log("Latest Update)");
+console.log("Latest Update)")
+
+// i am fixing some Bug
+console.log("Bug Fixed");
